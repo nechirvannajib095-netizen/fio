@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Future Influencers Organization - Building an Influential Generation" />
+  <title>Home - Future Influencers Organization</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href='https://unpkg.com/aos@2.3.1/dist/aos.css' rel='stylesheet'>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-container"> 
+      <a href="index.html" class="logo">
+  <img src="logo.PNG" alt="Future Influencers" height="50">
+</a>
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="events.html" class="nav-link">Events</a>
+        <a href="podcasts.html" class="nav-link">Podcasts</a>
+        <a href="team.html" class="nav-link">Our Team</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div class="mobile-menu">
+      <a href="index.html" class="mobile-nav-link active">Home</a>
+      <a href="events.html" class="mobile-nav-link">Events</a>
+      <a href="podcasts.html" class="mobile-nav-link">Podcasts</a>
+      <a href="team.html" class="mobile-nav-link">Our Team</a>
+      <a href="about.html" class="mobile-nav-link">About Us</a>
+      <a href="contact.html" class="mobile-nav-link">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section 1: Hero Section -->
+    <section class="hero-section" data-aos='fade-up'>
+      <div class="hero-overlay"></div>
+      <div class="hero-background"></div>
+      <div class="container hero-container">
+        <div class="hero-content">
+          <h1 class="hero-gradient-title">Welcome to the World of Influencers</h1>
+          <p class="hero-subtitle">Future Influencers Organization<br>Building an Influential Generation</p>
+          <div class="hero-buttons">
+            <a href="events.html" class="btn btn-primary">Events</a>
+            <a href="about.html" class="btn btn-secondary">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Our Events & Activities -->
+    <section class="section events-activities-section" data-aos='fade-right'>
+      <div class="container">
+        <h2>Our Events & Activities</h2>
+        <div class="events-slider-wrapper">
+          <button class="slider-nav prev" id="prevSlide" aria-label="Previous">‹</button>
+          <div class="events-slider" id="eventsSlider">
+            <article class="event-card">
+              <div class="event-image"><img src="assets/001.JPG" alt="Inclusive Education Training" /></div>
+              <div class="event-meta">
+                <span class="event-date">February 17, 2026</span>
+                <span class="card-category">Training</span>
+              </div>
+              <h3>Inclusive Education Training</h3>
+              <p>Training session under the Local SPACE Program, implemented by Save the Children Iraq.</p>
+              <a href="events.html" class="card-btn">Learn More</a>
+            </article>
+            <article class="event-card">
+              <div class="event-image"><img src="assets/002.JPG" alt="Cake with an Artist's Spirit" /></div>
+              <div class="event-meta">
+                <span class="event-date">February 21, 2026</span>
+                <span class="card-category">Workshop</span>
+              </div>
+              <h3>Cake with an Artist's Spirit</h3>
+              <p>Artistic session organized with Youth Speak and Green Olive Lounge.</p>
+              <a href="events.html" class="card-btn">Learn More</a>
+            </article>
+            <article class="event-card">
+              <div class="event-image"><img src="assets/003.jpg" alt="Art Discovery for Kids" /></div>
+              <div class="event-meta">
+                <span class="event-date">January 22, 2026</span>
+                <span class="card-category">Workshop</span>
+              </div>
+              <h3>Art Discovery for Kids</h3>
+              <p>Creative sessions organized by FIO with Youth Speak and ABI Academy.</p>
+              <a href="events.html" class="card-btn">Learn More</a>
+            </article>
+            <article class="event-card">
+              <div class="event-image"><img src="assets/004.PNG" alt="Appreciation Ceremony" /></div>
+              <div class="event-meta">
+                <span class="event-date">December 20, 2025</span>
+                <span class="card-category">Ceremony</span>
+              </div>
+              <h3>Appreciation Ceremony</h3>
+              <p>Honoring members and volunteers for their contributions to FIO.</p>
+              <a href="events.html" class="card-btn">Learn More</a>
+            </article>
+          </div>
+          <button class="slider-nav next" id="nextSlide" aria-label="Next">›</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Our Purpose -->
+    <section class="section purpose-section" data-aos='zoom-in'>
+      <div class="container">
+        <h2>Our Purpose</h2>
+        <p class="section-subtitle">The vision and mission that guide everything we do.</p>
+        <div class="purpose-grid">
+          <article class="card purpose-card" data-aos-delay='200'>
+            <h3>Our Mission</h3>
+            <p>Our mission is to develop youth into an active and influential generation capable of creating real, tangible impact in their lives and communities, with particular attention to the youth of the Kurdistan Region of Iraq.</p>
+          </article>
+          <article class="card purpose-card" data-aos-delay='400'>
+            <h3>Our Vision</h3>
+            <p>We envision a future where impact becomes a comprehensive and global concept, building a leading generation of youth who drive positive transformation in social, economic, cultural, and environmental fields.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Programs -->
+    <section class="section programs-section" data-aos='fade-left'>
+      <div class="container">
+        <h2>Programs</h2>
+        <div class="programs-grid">
+          <article class="card program-card" data-aos-delay='200'>
+            <div class="program-icon"><i class="fas fa-microphone"></i></div>
+            <h3>Influencers Podcast</h3>
+            <p>Conversations with change-makers and leaders to inspire the next generation of youth.</p>
+          </article>
+          <article class="card program-card" data-aos-delay='400'>
+            <div class="program-icon"><i class="fas fa-pen-nib"></i></div>
+            <h3>Influencers Pen</h3>
+            <p>Writing, publication, and media initiatives that amplify youth voices.</p>
+          </article>
+          <article class="card program-card" data-aos-delay='600'>
+            <div class="program-icon"><i class="fas fa-hand-holding-heart"></i></div>
+            <h3>Handmade Futures Program</h3>
+            <p>Workshops, creative programs, and interactive skill-building activities.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Our Core Values -->
+    <!-- Our Values -->
+        <div class="about-block our-values-block reveal-on-scroll">
+          <h2 class="section-title">Our Core Values</h2>
+          <div class="values-grid">
+            <div class="value-item">
+              <div class="value-icon"><i class="fas fa-handshake"></i></div>
+              <h3>Empowerment</h3>
+              <p>We support youth with tools, mentorship, and real opportunities to grow.</p>
+            </div>
+            <div class="value-item">
+              <div class="value-icon"><i class="fas fa-users"></i></div>
+              <h3>Collaboration</h3>
+              <p>We create teams and communities that solve problems together.</p>
+            </div>
+            <div class="value-item">
+              <div class="value-icon"><i class="fas fa-chart-line"></i></div>
+              <h3>Impact</h3>
+              <p>We measure success through actual results and positive change.</p>
+            </div>
+            <div class="value-item">
+              <div class="value-icon"><i class="fas fa-shield"></i></div>
+              <h3>Responsibility</h3>
+              <p>We act with honesty, care, and long-term commitment to our community.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5.5: Testimonials -->
+    <section class="section testimonials-section" data-aos='fade-up'>
+      <div class="container">
+        <h2>What People Say About Us</h2>
+        <p class="section-subtitle">Real voices from youth and partners who experienced Future Influencers Organization.</p>
+
+        <div class="testimonials-slider-wrapper">
+          <div class="testimonials-slider" id="testimonialsSlider">
+            <article class="testimonial-card card" data-aos-delay='100'>
+              <div class="testimonial-profile"><img src="assets/006.jpg" alt="Aminah"></div>
+              <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+              <h3>Aminah Khalid</h3>
+              <p class="testimonial-role">Youth Empowerment Leader</p>
+              <p class="testimonial-text">Joining FIO has been life-changing. Their programs helped me develop leadership skills and run community initiatives with confidence and purpose.</p>
+              <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </article>
+            <article class="testimonial-card card" data-aos-delay='100'>
+              <div class="testimonial-profile"><img src="assets/011.jpg" alt="Aminah"></div>
+              <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+              <h3>Aminah Khalid</h3>
+              <p class="testimonial-role">Youth Empowerment Leader</p>
+              <p class="testimonial-text">Joining FIO has been life-changing. Their programs helped me develop leadership skills and run community initiatives with confidence and purpose.</p>
+              <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </article>
+            <article class="testimonial-card card" data-aos-delay='200'>
+              <div class="testimonial-profile"><img src="assets/007.jpg" alt="Karim"></div>
+              <h3>Karim Mohsen</h3>
+              <p class="testimonial-role">Volunteer Coordinator</p>
+              <p class="testimonial-text">The supportive community and structured workshops made it easy to grow new skills, connect with peers, and design high-impact youth projects.</p>
+              <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </article>
+            <article class="testimonial-card card" data-aos-delay='300'>
+              <div class="testimonial-profile"><img src="assets/009.jpg" alt="Sara"></div>
+              <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+              <h3>Sara Hassan</h3>
+              <p class="testimonial-role">Program Participant</p>
+              <p class="testimonial-text">FIO’s mentorship and events gave me access to real opportunities. I now lead my own social campaign with stronger purpose and impact.</p>
+              <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </article>
+          </div>
+        </div>
+        <div class="testimonial-dots" id="testimonialDots" aria-label="Testimonial navigation"></div>
+      </div>
+    </section>
+
+    <!-- Section 6: Who We Are -->
+    <section class="section split-section about-section" data-aos='slide-up'>
+      <div class="container split-container">
+        <div class="split-text">
+          <h2>Who We Are</h2>
+          <p>Future Influencers Organization is an independent, non-governmental, and non-profit organization dedicated to empowering a new generation of youth. Founded on November 26, 2023, and officially registered on March 13, 2025, in the Kurdistan Region of Iraq.</p>
+          <p>We provide the tools, opportunities, and environment needed for youth to develop their skills, enhance their role in society, and become active agents of positive change.</p>
+          <a href="about.html" class="btn btn-secondary">Read Our Full Story</a>
+        </div>
+        <div class="split-image">
+          <img src="assets/005.JPG" alt="Future Influencers Organization" />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-content">
+        <div class="footer-column">
+          <div class="footer-logo">Future <span>Influencers</span></div>
+          <p class="footer-desc">Future Influencers Organization – Building an Influential Generation.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-column">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="podcasts.html">Podcast</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="team.html">Our Team</a></li>
+            <li><a href="#">Partners</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Programs</h4>
+          <ul class="footer-links">
+            <li><a href="podcasts.html">Influencers Podcast</a></li>
+            <li><a href="#">Personal Development</a></li>
+            <li><a href="#">Handmade Futures Program</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Contact Info</h4>
+          <ul class="footer-contact">
+            <li><i class="fas fa-envelope"></i> <a href="mailto:info@futureinf.org">info@futureinf.org</a></li>
+            <li><i class="fas fa-phone"></i> <a href="tel:+964751273475">+964 751 273 475</a></li>
+            <li><i class="fas fa-map-marker-alt"></i> Dohuk Governorate, Iraq</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-divider"></div>
+      <div class="footer-copyright">
+        <p>© 2026 Future Influencers Organization. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src='https://unpkg.com/aos@2.3.1/dist/aos.js'></script>
+  <script>
+    AOS.init();
+
+    (function() {
+      const slider = document.getElementById('eventsSlider');
+      const slides = Array.from(slider.querySelectorAll('.event-card'));
+      const prevBtn = document.getElementById('prevSlide');
+      const nextBtn = document.getElementById('nextSlide');
+      const wrapper = document.querySelector('.events-slider-wrapper');
+
+      let currentIndex = 0;
+      let startX = 0;
+      let startY = 0;
+      let currentTranslate = 0;
+      let previousTranslate = 0;
+      let isDragging = false;
+      let isSwiping = false;
+
+      const getVisibleCount = () => {
+        const w = window.innerWidth;
+        if (w >= 1025) return 4;
+        if (w >= 769) return 2;
+        return 1;
+      };
+
+      const getCardSpacing = () => {
+        const style = getComputedStyle(slider);
+        const gap = parseFloat(style.columnGap || style.gap || '0');
+        return gap || 0;
+      };
+
+      const updateTranslation = () => {
+        const visibleCount = getVisibleCount();
+        const maxIndex = Math.max(0, slides.length - visibleCount);
+        currentIndex = Math.min(Math.max(0, currentIndex), maxIndex);
+
+        const cardFullWidth = slides[0].offsetWidth + getCardSpacing();
+        previousTranslate = -currentIndex * cardFullWidth;
+        currentTranslate = previousTranslate;
+
+        slider.style.transition = 'transform 0.45s ease-out';
+        slider.style.transform = `translateX(${previousTranslate}px)`;
+      };
+
+      const moveTo = (direction) => {
+        const visibleCount = getVisibleCount();
+        const maxIndex = Math.max(0, slides.length - visibleCount);
+
+        if (direction === 'next') {
+          currentIndex = Math.min(maxIndex, currentIndex + 1);
+        } else if (direction === 'prev') {
+          currentIndex = Math.max(0, currentIndex - 1);
+        }
+
+        updateTranslation();
+      };
+
+      const onTouchStart = (e) => {
+        if (e.touches.length !== 1) return;
+        isDragging = true;
+        isSwiping = false;
+        startX = e.touches[0].clientX;
+        startY = e.touches[0].clientY;
+        slider.style.transition = 'none';
+      };
+
+      const onTouchMove = (e) => {
+        if (!isDragging || e.touches.length !== 1) return;
+
+        const currentX = e.touches[0].clientX;
+        const currentY = e.touches[0].clientY;
+        const dx = currentX - startX;
+        const dy = currentY - startY;
+
+        if (!isSwiping && Math.abs(dx) > Math.abs(dy) && Math.abs(dx) > 5) {
+          isSwiping = true;
+          slider.style.cursor = 'grabbing';
+        }
+
+        if (isSwiping) {
+          e.preventDefault();
+          currentTranslate = previousTranslate + dx;
+          slider.style.transform = `translateX(${currentTranslate}px)`;
+        }
+      };
+
+      const onTouchEnd = (e) => {
+        if (!isDragging) return;
+
+        isDragging = false;
+        slider.style.cursor = 'grab';
+        const movedBy = currentTranslate - previousTranslate;
+        const threshold = Math.max(30, window.innerWidth * 0.12);
+
+        if (isSwiping && movedBy < -threshold) {
+          moveTo('next');
+        } else if (isSwiping && movedBy > threshold) {
+          moveTo('prev');
+        } else {
+          updateTranslation();
+        }
+
+        isSwiping = false;
+      };
+
+      const onResize = () => {
+        updateTranslation();
+      };
+
+      prevBtn.addEventListener('click', () => moveTo('prev'));
+      nextBtn.addEventListener('click', () => moveTo('next'));
+      window.addEventListener('resize', onResize);
+
+      slider.addEventListener('touchstart', onTouchStart, { passive: true });
+      slider.addEventListener('touchmove', onTouchMove, { passive: false });
+      slider.addEventListener('touchend', onTouchEnd);
+      slider.addEventListener('touchcancel', onTouchEnd);
+
+      if (wrapper) {
+        wrapper.style.touchAction = 'pan-y';
+      }
+
+      slider.style.touchAction = 'pan-y';
+      slider.style.cursor = 'grab';
+
+      updateTranslation();
+    })();
+  </script>
+</body>
+</html>
+
